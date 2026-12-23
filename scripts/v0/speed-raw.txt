@@ -1,0 +1,72 @@
+10:55:20
+v0 english | cv2 4.10.0 | ready 30.5 | median 2.33 | slowest 4.35 | peak 1105 MB
+  english_000.jpg 402x497 OCR 4.35s | matching 0.108s for 4 lines
+  english_014.jpg 447x447 OCR 4.13s | matching 0.077s for 3 lines
+  english_029.jpg 485x412 OCR 3.27s | matching 0.095s for 4 lines
+  english_046.jpg 450x444 OCR 2.07s | matching 0.147s for 6 lines
+  english_063.jpg 515x388 OCR 1.97s | matching 0.024s for 1 lines
+  english_078.jpg 556x359 OCR 2.32s | matching 0.170s for 6 lines
+  english_092.jpg 447x447 OCR 1.97s | matching 0.095s for 3 lines
+  english_107.jpg 497x402 OCR 2.33s | matching 0.214s for 7 lines
+  matching median 0.101s; loading the name list once 0.023s
+10:56:22
+v0 test | cv2 4.10.0 | ready 7.7 | median 14.50 | slowest 19.60 | peak 4561 MB
+  test_00.jpg 892x1600 OCR 12.76s | matching 0.515s for 15 lines
+  test_04.jpg 667x1600 OCR 6.32s | matching 0.179s for 6 lines
+  test_07.jpg 1200x1600 OCR 16.76s | matching 0.895s for 32 lines
+  test_11.jpg 1600x1200 OCR 13.42s | matching 0.128s for 6 lines
+  test_16.jpg 1084x1600 OCR 15.40s | matching 0.200s for 10 lines
+  test_19.jpg 1200x1600 OCR 19.60s | matching 0.155s for 8 lines
+  test_22.jpg 900x1600 OCR 14.25s | matching 0.586s for 15 lines
+  test_25.jpg 960x1280 OCR 14.75s | matching 0.084s for 2 lines
+  matching median 0.189s; loading the name list once 0.021s
+10:58:34
+v0 english | cv2 4.10.0 | ready 8.7 | median 2.63 | slowest 3.70 | peak 1103 MB
+  english_000.jpg 402x497 OCR 1.82s | matching 0.142s for 4 lines
+  english_014.jpg 447x447 OCR 2.26s | matching 0.093s for 3 lines
+  english_029.jpg 485x412 OCR 3.70s | matching 0.105s for 4 lines
+  english_046.jpg 450x444 OCR 2.70s | matching 0.147s for 6 lines
+  english_063.jpg 515x388 OCR 2.95s | matching 0.023s for 1 lines
+  english_078.jpg 556x359 OCR 3.03s | matching 0.138s for 6 lines
+  english_092.jpg 447x447 OCR 1.67s | matching 0.069s for 3 lines
+  english_107.jpg 497x402 OCR 2.56s | matching 0.151s for 7 lines
+  matching median 0.122s; loading the name list once 0.018s
+10:59:10
+v2 speed.py easyocr english (columns: ready, median, slowest, peak MB)
+| easyocr | 25.1 | 1.7 | 2.7 | 1099 |
+10:59:53
+
+EXTRA RUNS, alternating
+11:00:16 v0 script in v0's environment
+v0 english | cv2 4.10.0 | ready 8.8 | median 2.23 | slowest 3.23 | peak 1108 MB
+  english_000.jpg 402x497 OCR 1.88s
+  english_014.jpg 447x447 OCR 2.33s
+  english_029.jpg 485x412 OCR 3.23s
+  english_046.jpg 450x444 OCR 1.88s
+  english_063.jpg 515x388 OCR 1.97s
+  english_078.jpg 556x359 OCR 2.74s
+  english_092.jpg 447x447 OCR 2.15s
+  english_107.jpg 497x402 OCR 2.32s
+  matching median 0.174s; loading the name list once 0.013s
+11:00:50 speed.py in v2's EasyOCR environment
+| easyocr | 6.9 | 2.2 | 3.3 | 1100 |
+11:01:21 speed.py in v0's environment
+| easyocr | 8.6 | 1.9 | 3.2 | 1102 |
+11:01:51 v0 script in v0's environment
+v0 english | cv2 4.10.0 | ready 10.9 | median 4.69 | slowest 31.79 | peak 1098 MB
+  english_000.jpg 402x497 OCR 3.51s
+  english_014.jpg 447x447 OCR 3.77s
+  english_029.jpg 485x412 OCR 31.79s
+  english_046.jpg 450x444 OCR 4.58s
+  english_063.jpg 515x388 OCR 4.79s
+  english_078.jpg 556x359 OCR 7.63s
+  english_092.jpg 447x447 OCR 3.33s
+  english_107.jpg 497x402 OCR 6.78s
+  matching median 0.263s; loading the name list once 0.024s
+11:03:17 speed.py in v2's EasyOCR environment
+| easyocr | 10.4 | 1.9 | 3.4 | 1098 |
+11:03:51 speed.py in v0's environment
+| easyocr | 8.4 | 3.3 | 4.6 | 1101 |
+11:04:33
+torch 2.8.0+cpu threads 4 | numpy 2.1.2 | cv2 4.10.0 threads 8 | scipy 1.16.2 | skimage 0.25.2 | pillow 11.0.0 ...\site-packages\torch\__init__.py
+torch 2.8.0+cpu threads 4 | numpy 2.5.5 | cv2 5.1.0 threads 8 | scipy 1.18.1 | skimage 0.26.0 | pillow 13.0.0 ...\site-packages\torch\__init__.py

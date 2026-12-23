@@ -1,0 +1,39 @@
+﻿group,photo,label_ingredients,v1_matched_names,ingredients_scored,verdict
+foil,foil_00.jpg,amoxicillin,,,nothing
+foil,foil_01.jpg,metformin+vildagliptin,,,nothing
+foil,foil_02.jpg,metformin+vildagliptin,,,nothing
+foil,foil_04.jpg,methylcobalamin,,,nothing
+foil,foil_05.jpg,amlodipine+telmisartan,,,nothing
+foil,foil_06.jpg,hydrochlorothiazide+telmisartan,,,nothing
+foil,foil_07.jpg,metformin,metformin hydrochloride,metformin,right
+foil,foil_08.jpg,norfloxacin,norfloxacin,norfloxacin,right
+foil,foil_09.jpg,aspirin,,,nothing
+foil,foil_10.jpg,metformin,,,nothing
+foil,foil_11.jpg,diclofenac,,,nothing
+foil,foil_12.jpg,amoxicillin+clavulanic acid,,,nothing
+foil,foil_13.jpg,folic acid,,,nothing
+foil,foil_14.jpg,vitamin e,,,nothing
+foil,foil_15.jpg,carbonyl iron+folic acid+zinc sulfate,,,nothing
+foil,foil_16.jpg,carbonyl iron+folic acid+zinc sulfate,zinc sulfate; folic acid,folic acid+zinc sulfate,partial
+foil,foil_17.jpg,aspirin,nasal,nasal,wrong
+foil,foil_18.jpg,ibuprofen+paracetamol,ibuprofen; paracetamol,ibuprofen+paracetamol,right
+foil,foil_19.jpg,caffeine+chlorpheniramine+paracetamol+phenylephrine,caffeine,caffeine,partial
+foil,foil_20.jpg,hydrochlorothiazide+telmisartan,hydrochlorothiazide process 2; telmisartan,hydrochlorothiazide+telmisartan,right
+foil,foil_21.jpg,atorvastatin+fenofibrate,,,nothing
+foil,foil_22.jpg,rabeprazole,,,nothing
+foil,foil_23.jpg,betahistine,,,nothing
+foil,foil_24.jpg,etofylline+theophylline,,,nothing
+foil,foil_25.jpg,metronidazole,,,nothing
+foil,foil_26.jpg,bilastine,,,nothing
+foil,foil_27.jpg,pantoprazole,,,nothing
+foil,foil_28.jpg,amlodipine+atenolol,,,nothing
+foil,foil_29.jpg,pantoprazole,,,nothing
+foil,foil_30.jpg,atenolol,,,nothing
+foil,foil_31.jpg,aceclofenac+paracetamol+thiocolchicoside,,,nothing
+foil,foil_32.jpg,amlodipine,,,nothing
+foil,foil_33.jpg,paracetamol,,,nothing
+foil,foil_34.jpg,ibuprofen+paracetamol,,,nothing
+foil,foil_36.jpg,paracetamol,,,nothing
+foil,foil_37.jpg,paracetamol,,,nothing
+foil,foil_38.jpg,paracetamol,,,nothing
+foil,foil_39.jpg,paracetamol,,,nothing

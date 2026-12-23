@@ -1,0 +1,31 @@
+﻿group,photo,label_ingredients,v2_matched_names,could_be,verdict
+pack,strip_00.jpg,pregabalin,pregabalin,,right
+pack,strip_01.jpg,alendronic acid,alendronic acid,,right
+pack,strip_02.jpg,azithromycin,azithromycin,,right
+pack,strip_03.jpg,carboplatin,carboplatin,,right
+pack,strip_04.jpg,betamethasone,betamethasone,,right
+pack,strip_05.jpg,citalopram,citalopram,,right
+pack,strip_06.jpg,dabigatran,dabigatran,,right
+pack,strip_07.jpg,methotrexate,methotrexate,,right
+pack,strip_08.jpg,ezetimibe,ezetimibe,,right
+pack,strip_09.jpg,fluoxetine,fluoxetine,,right
+pack,strip_10.jpg,folic acid,folic acid,,right
+pack,strip_11.jpg,hydrochlorothiazide,hydrochlorothiazide,,right
+pack,strip_12.jpg,mifepristone+misoprostol,mifepristone,,partial
+pack,strip_13.jpg,latanoprost,latanoprost,,right
+pack,strip_14.jpg,loperamide,loperamide,,right
+pack,strip_15.jpg,lorazepam,lorazepam,,right
+pack,strip_16.jpg,meloxicam,meloxicam,,right
+pack,strip_17.jpg,metoclopramide,metoclopramide,,right
+pack,strip_18.jpg,metronidazole,metronidazole,,right
+pack,strip_19.jpg,omeprazole,omeprazole,,right
+pack,strip_20.jpg,oxazepam,oxazepam,,right
+pack,strip_21.jpg,pantoprazole,pantoprazole,,right
+pack,strip_22.jpg,prednisolone,prednisolone,,right
+pack,strip_23.jpg,propranolol,propranolol,,right
+pack,strip_24.jpg,rosiglitazone,rosiglitazone,,right
+pack,strip_25.jpg,sodium chloride,sodium chloride,,right
+pack,strip_26.jpg,tacrolimus,tacrolimus,,right
+pack,strip_27.jpg,ticagrelor,ticagrelor,,right
+pack,strip_28.jpg,verapamil,verapamil,,right
+pack,strip_29.jpg,zolpidem,zolpidem,,right

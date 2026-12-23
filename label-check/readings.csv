@@ -1,0 +1,144 @@
+photo,ingredients_read,strength_read,brand_read,also_mentioned,confidence,note
+test_00.jpg,pantoprazole (sodium),40 mg,Pantocid 40,,clear,
+test_01.jpg,dapagliflozin + sitagliptin + metformin (hydrochloride),10 mg + 100 mg + 1000 mg,SGLTD-Trio 1000,,clear,
+test_03.jpg,chlorthalidone,12.5 mg,CTD-12.5,,clear,
+test_04.jpg,cilnidipine + telmisartan + chlorthalidone,10 mg + 40 mg + 12.5 mg,Telvas-LNC 12.5,,clear,names clear; the small print with the strengths is blurred
+test_05.jpg,sitagliptin (phosphate) + metformin (hydrochloride),50 mg + 500 mg,Sitafresh M-500,,clear,
+test_06.jpg,tinidazole,500 mg,Tinazol,,clear,
+test_07.jpg,ofloxacin + ornidazole,200 mg + 500 mg,,,clear,no brand printed; maker Hindustan Antibiotics
+test_09.jpg,omeprazole,20 mg,Omigest,,clear,
+test_10.jpg,cinnarizine,25 mg,Stugico-25,,clear,
+test_11.jpg,fexofenadine (hydrochloride),120 mg,Fexinol-120,,clear,
+test_14.jpg,naproxen,250 mg,Naproxen-250,,clear,
+test_15.jpg,mefenamic acid + dicyclomine (hydrochloride),250 mg + 10 mg,Mefkal-Spas,,clear,photo is upside down
+test_16.jpg,rabeprazole (sodium) + domperidone,20 mg + 30 mg,Rabicer-DSR,,clear,
+test_17.jpg,pantoprazole (sodium),20 mg,Pan 20,,clear,
+test_18.jpg,metronidazole,400 mg,Flagyl 400,,clear,
+test_19.jpg,cefixime + ofloxacin,200 mg + 200 mg,Zanocin Plus,,clear,
+test_20.jpg,pantoprazole (sodium) + domperidone,40 mg + 30 mg,Pantosec D SR,,clear,
+test_21.jpg,ofloxacin + ornidazole,200 mg + 500 mg,Zanocin-OZ,,clear,
+test_22.jpg,amlodipine (besilate) + atenolol,amlodipine strength hidden by sticker + 50 mg,Amlopres-AT,,clear,sticker covers part of the text
+test_23.jpg,amoxycillin + potassium clavulanate (clavulanic acid),500 mg + 125 mg,Amoxyclav 625,,clear,
+test_24.jpg,amlodipine (besilate),5 mg,Amlovas-5,,clear,
+test_25.jpg,paracetamol,650 mg,Dolopar-650,,clear,
+test_26.jpg,paracetamol,500 mg,P-500,,clear,
+test_27.jpg,paracetamol,500 mg,Parafast 500,,clear,
+test_29.jpg,paracetamol,500 mg,Fepanil-500,,clear,
+english_000.jpg,pregabalin,300 mg,Nervigesic,,clear,
+english_001.jpg,pregabalin,300 mg,Nervigesic,,clear,
+english_002.jpg,acetaminophen,500 mg,Malidens 500,,clear,
+english_003.jpg,acetaminophen,500 mg,Malidens 500,,clear,
+english_004.jpg,alendronate sodium,70 mg,Alendate-70,,clear,
+english_005.jpg,alendronate sodium,70 mg,Alendeos 70,,clear,
+english_006.jpg,allopurinol,300 mg,,,clear,no brand; front says 300 mg but the side of the box says 100 mg
+english_007.jpg,allopurinol,100 mg,,,clear,no brand; maker PT Triman
+english_008.jpg,amlodipine besylate,5 (from the brand Amlode-5; no mg printed),Amlode-5,,clear,
+english_009.jpg,amlodipine,5 mg,Amlo-5,,clear,
+english_010.jpg,azithromycin,500 (Azirio-500; 500 mg faint in small print),Azirio-500,,clear,
+english_011.jpg,atenolol,50 mg,Tenolol-50,,clear,
+english_012.jpg,atenolol,50 mg,Tenolol-50,,clear,
+english_013.jpg,bupropion hydrochloride,150 mg,Bupron SR 150,,clear,small photo
+english_014.jpg,bupropion hydrochloride,150 mg,Bupron XL 150,,clear,small photo
+english_015.jpg,carboplatin,450 mg/45 ml,Carbolieva,,clear,
+english_016.jpg,carboplatin,450 mg/45 ml,Carba-450,,clear,
+english_018.jpg,carvedilol,12.5 mg,Cardilox 12.5,,clear,
+english_019.jpg,betamethasone (sodium phosphate),1.0 mg,Betnesol Forte,,clear,
+english_020.jpg,betamethasone (sodium phosphate),0.5 mg,Betnesol,,clear,
+english_021.jpg,febuxostat,80 mg,Endeavour's Furic 80 mg,,clear,
+english_022.jpg,febuxostat,80 mg,Endeavour's Furic 80 mg,,clear,
+english_023.jpg,citalopram (hydrobromide),20 mg,Citacan-20,,clear,
+english_024.jpg,citalopram (hydrobromide),20 mg,Citacan 20,,clear,
+english_025.jpg,cyclosporine,50 mg,Cycrostat 50,,clear,
+english_026.jpg,cyclosporine,100 mg,Cycrostat 100,,clear,
+english_027.jpg,dabigatran etexilate,75 mg,Dabigo 75 mg,,clear,
+english_028.jpg,dabigatran etexilate,75 mg,Dabigo 75 mg,,clear,
+english_029.jpg,diltiazem hydrochloride,60 mg,Dilzem-60,,clear,
+english_031.jpg,methotrexate,10 mg,Folitrax-10,,clear,
+english_032.jpg,methotrexate,10 (from the brand Folitrax-10; no mg printed),Folitrax-10,,clear,
+english_033.jpg,enalapril maleate,5 mg,Jpleprill-5,,clear,
+english_034.jpg,enalapril maleate,5 mg,Jpleprill-5,,clear,
+english_035.jpg,ezetimibe,10 mg,Ezetim,,clear,
+english_038.jpg,fentanyl (citrate),100 mcg/2 ml,Fentanyl,,clear,
+english_039.jpg,fexofenadine hydrochloride,180 mg,Fexy 180,,clear,ingredient clear; brand letters are faint
+english_040.jpg,fexofenadine hydrochloride,180 mg,Histafree-180,,clear,
+english_041.jpg,fluoxetine,20 (from the brand Fluxitime-20; no mg legible),Fluxitime-20,,clear,
+english_042.jpg,fluoxetine,20 mg,Fluoxine,,clear,
+english_043.jpg,vilanterol + fluticasone furoate + glycopyrronium,25 mcg + 100 mcg + 50 mcg,Vilfuro-G,,clear,
+english_044.jpg,fexofenadine hydrochloride,30 mg,,,clear,no brand; maker Actiza; packet misspells it Hydrochoride
+english_045.jpg,folic acid,5 mg,Folimed,,clear,
+english_046.jpg,folic acid,5 mg,Folimed,,clear,
+english_047.jpg,frusemide,40 mg,Lasix,,clear,
+english_048.jpg,frusemide,40 mg,Lasix,,clear,
+english_049.jpg,hydrochlorothiazide,12.5 mg,Hctzide 12.5mg,,clear,
+english_050.jpg,hydrochlorothiazide,12.5 mg,Hctzide 12.5mg,,clear,
+english_051.jpg,irbesartan,,Irbepex,,clear,no strength visible
+english_052.jpg,irbesartan,,Irbepex,,clear,no strength visible
+english_053.jpg,mifepristone + misoprostol,200 mg + 200 mcg,Gladmi-Kit,,clear,
+english_054.jpg,misoprostol,200 mcg,Misoglad,,clear,
+english_055.jpg,isosorbide mononitrate,20 mg,Ismo 20,,clear,
+english_056.jpg,isosorbide mononitrate,20 mg,Ismo 20,,clear,
+english_057.jpg,lansoprazole,30 mg,Lecent-30,,clear,
+english_061.jpg,levothyroxine (sodium),50 mcg,Euthyrox (number cut off),,clear,also printed as L-Thyroxine sodium; name runs round the edge of the bottle
+english_062.jpg,levothyroxine sodium,125 mcg,Euthyrox 125,,clear,also printed as L-Thyroxine sodium
+english_063.jpg,loperamide hydrochloride,one digit of mg too blurred to read,Lomovex,,clear,
+english_064.jpg,loperamide hydrochloride,2 mg,Lomocare,,clear,
+english_065.jpg,loratadine,10 (from the brand Lor-10; no mg printed),Lor-10,,clear,
+english_066.jpg,loratadine,10 mg,Lorget 10,,clear,
+english_068.jpg,lorazepam,2 mg,Ativan-2mg,,clear,brand partly faint
+english_069.jpg,losartan potassium,50 mg,Losartas-50,,clear,
+english_070.jpg,losartan potassium + amlodipine besilate,50 mg + 5 mg,Losar-A,,clear,
+english_071.jpg,magnesium sulphate,50% (1000 mg/2 ml),Magsocan 50%,,clear,
+english_072.jpg,magnesium sulphate,50% (1000 mg/2 ml),Magsocan 50%,,clear,
+english_073.jpg,meloxicam + paracetamol,too blurred to read surely (looks like 100 mg + 1500 mg),Melonex Plus,,clear,animal medicine; names clear
+english_074.jpg,meloxicam,100 mg,Melonex,,clear,animal medicine
+english_075.jpg,metformin hydrochloride,500 mg,Metfor,,clear,
+english_076.jpg,metformin hydrochloride,500 mg,Okamet-500,,clear,
+english_077.jpg,metoclopramide hydrochloride,10 mg,Oaknet's Reglan,,clear,
+english_078.jpg,metoclopramide hydrochloride,,Oaknet's Reglan,,clear,no strength visible
+english_079.jpg,metoprolol succinate,50 mg,MetOnce 50,metoprolol tartrate (50 mg equivalent),clear,small print: 47.50 mg succinate equals 50 mg tartrate
+english_080.jpg,metoprolol succinate,50 mg,Metolar XT-50,metoprolol tartrate (50 mg equivalent),clear,small print: 47.5 mg succinate equals 50 mg tartrate
+english_081.jpg,metronidazole,400 mg,,,clear,no brand; maker Vikram
+english_082.jpg,metronidazole,400 mg,Metroga 400,,clear,
+english_083.jpg,linagliptin + metformin (HCl),metformin 500 (M-500 on the box); linagliptin strength too blurred to read,Modulin-M 500,,clear,
+english_084.jpg,linagliptin,2.5 (from the brand Modulin 2.5; mg blurred),Modulin 2.5,,clear,
+english_085.jpg,ofloxacin + ornidazole,,Ofloglee OZ,,clear,no strength legible
+english_086.jpg,ofloxacin,400 (from the brand Oflomac 400; no mg printed),Oflomac 400,,clear,website watermark across the box
+english_087.jpg,omeprazole + domperidone,20 mg + 10 mg,Omiflux,,clear,
+english_088.jpg,omeprazole,20 mg,Omez,,clear,
+english_089.jpg,ondansetron,4 (Ondup-4; the seller's caption under the photo says 4mg),Ondup-4,,clear,caption under the photo says Ondansetron Hydrochloride 4mg
+english_090.jpg,ondansetron,4 (from the brand Ondem-4; no mg legible),Ondem-4,,clear,
+english_091.jpg,oxazepam,10 (from the brand Anxozap 10; no mg printed),Anxozap 10,,clear,
+english_092.jpg,oxazepam,30 (from the brand Anxozap 30; no mg printed),Anxozap 30,,clear,
+english_093.jpg,pantoprazole (sodium),40 mg,Pan 40,,clear,
+english_094.jpg,pantoprazole (sodium),40 mg,Pan 40,,clear,
+english_095.jpg,paracetamol,500 mg,Dolo-500,,clear,
+english_096.jpg,paracetamol,500 mg,Healthy Para-500,,clear,
+english_097.jpg,potassium chloride,600 mg,K-Tab,,clear,
+english_098.jpg,potassium chloride,600 mg,K-Tab,,clear,
+english_099.jpg,prednisolone,10 mg,Prednee-10,,clear,
+english_100.jpg,prednisolone,10 (from the brand Pe-Solon-10; no mg printed),Pe-Solon-10,,clear,
+english_101.jpg,prochlorperazine maleate,5 mg,Stemetil,,clear,
+english_102.jpg,prochlorperazine (maleate),5 mg,Stemetil,,clear,
+english_103.jpg,propranolol hydrochloride,40 (from the brand Procop 40; no mg printed),Procop 40,,clear,
+english_104.jpg,propranolol hydrochloride,20 mg,Propong-20,,clear,
+english_105.jpg,ramipril,5 mg,Ramipres-5,,clear,
+english_107.jpg,risedronate sodium,35 mg,Fosrise-35,,clear,
+english_108.jpg,rofecoxib,25 (unit hidden behind the strip),Vioxx,,clear,
+english_109.jpg,rosuvastatin calcium,10 mg,Rosudoz-10,,clear,
+english_110.jpg,rosuvastatin calcium,10 (from the brand; no mg legible),Okrostin-10,,clear,ingredient clear; brand letters are blurred and may be wrong
+english_111.jpg,sodium chloride,0.9%,,,clear,no brand for the medicine; maker Baxter (Viaflex is the bag)
+english_115.jpg,spironolactone,25 (from the brand Aldactone 25; no mg legible),Aldactone 25,,clear,
+english_116.jpg,spironolactone,25 (from the brand Vrilactone 25; no mg legible),Vrilactone 25,,clear,
+english_117.jpg,tacrolimus,0.5 mg and 1 mg (two boxes),Takfa 0.5 and Takfa 1,,clear,two boxes of the same medicine
+english_118.jpg,tacrolimus,1 mg,Tacroren 1,,clear,
+english_119.jpg,terbinafine hydrochloride,250 (from the brand; no mg printed),Terbikelp-250,,clear,ingredient clear; brand could be Terbihelp
+english_120.jpg,terbinafine,250 (from the brand Terkey-250; no mg legible),Terkey-250,,clear,
+english_121.jpg,ticagrelor,90 mg,Ticlor-90,,clear,
+english_122.jpg,ticagrelor,90 mg,Ticamark-90,,clear,
+english_123.jpg,venlafaxine,150 mg,Venlaf ER 150,,clear,
+english_124.jpg,venlafaxine (hydrochloride),150 mg,Venlaf ER 150,,clear,
+english_125.jpg,verapamil hydrochloride,40 mg,Calaptin 40,,clear,
+english_128.jpg,warfarin sodium,2 mg,Warf-2,,clear,
+english_129.jpg,warfarin sodium,3 mg,Warf-3,,clear,
+english_130.jpg,zolpidem,10 (from the brand Zoltrate-10; no mg printed),Zoltrate-10,,clear,
+english_131.jpg,zolpidem (tartrate),10 mg,Zoltrate-10,,clear,

@@ -1,0 +1,26 @@
+﻿group,photo,label_ingredients,v1_matched_names,ingredients_scored,verdict
+test,test_00.jpg,pantoprazole,,,nothing
+test,test_01.jpg,dapagliflozin+metformin+sitagliptin,,,nothing
+test,test_03.jpg,chlorthalidone,,,nothing
+test,test_04.jpg,chlorthalidone+cilnidipine+telmisartan,,,nothing
+test,test_05.jpg,metformin+sitagliptin,sitagliptin phosphate monohydrate; metformin hydrochloride,metformin+sitagliptin,right
+test,test_06.jpg,tinidazole,tinidazole,tinidazole,right
+test,test_07.jpg,ofloxacin+ornidazole,,,nothing
+test,test_09.jpg,omeprazole,,,nothing
+test,test_10.jpg,cinnarizine,,,nothing
+test,test_11.jpg,fexofenadine,fexofenadine hydrochloride,fexofenadine,right
+test,test_14.jpg,naproxen,,,nothing
+test,test_15.jpg,dicyclomine+mefenamic acid,,,nothing
+test,test_16.jpg,domperidone+rabeprazole,,,nothing
+test,test_17.jpg,pantoprazole,,,nothing
+test,test_18.jpg,metronidazole,,,nothing
+test,test_19.jpg,cefixime+ofloxacin,,,nothing
+test,test_20.jpg,domperidone+pantoprazole,,,nothing
+test,test_21.jpg,ofloxacin+ornidazole,,,nothing
+test,test_22.jpg,amlodipine+atenolol,,,nothing
+test,test_23.jpg,amoxicillin+clavulanic acid,,,nothing
+test,test_24.jpg,amlodipine,,,nothing
+test,test_25.jpg,paracetamol,,,nothing
+test,test_26.jpg,paracetamol,,,nothing
+test,test_27.jpg,paracetamol,,,nothing
+test,test_29.jpg,paracetamol,,,nothing

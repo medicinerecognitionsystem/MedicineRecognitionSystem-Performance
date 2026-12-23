@@ -1,0 +1,39 @@
+﻿group,photo,label_ingredients,v2_matched_names,could_be,verdict
+foil,foil_00.jpg,amoxicillin,amoxicillin,,right
+foil,foil_01.jpg,metformin+vildagliptin,metformin+vildagliptin,,right
+foil,foil_02.jpg,metformin+vildagliptin,vildagliptin+metformin,,right
+foil,foil_04.jpg,methylcobalamin,folic acid+pyridoxine+methylcobalamin,,right
+foil,foil_05.jpg,amlodipine+telmisartan,amlodipine+telmisartan,,right
+foil,foil_06.jpg,hydrochlorothiazide+telmisartan,hydrochlorothiazide+telmisartan,,right
+foil,foil_07.jpg,metformin,metformin,,right
+foil,foil_08.jpg,norfloxacin,norfloxacin,,right
+foil,foil_09.jpg,aspirin,aspirin,,right
+foil,foil_10.jpg,metformin,metformin,,right
+foil,foil_11.jpg,diclofenac,diclofenac,,right
+foil,foil_12.jpg,amoxicillin+clavulanic acid,clavulanic acid+amoxicillin,,right
+foil,foil_13.jpg,folic acid,folic acid,,right
+foil,foil_14.jpg,vitamin e,vitamin e,,right
+foil,foil_15.jpg,carbonyl iron+folic acid+zinc sulfate,carbonyl iron+zinc+folic acid,,partial
+foil,foil_16.jpg,carbonyl iron+folic acid+zinc sulfate,carbonyl iron+zinc sulfate+folic acid,,right
+foil,foil_17.jpg,aspirin,aspirin,,right
+foil,foil_18.jpg,ibuprofen+paracetamol,ibuprofen+paracetamol,,right
+foil,foil_19.jpg,caffeine+chlorpheniramine+paracetamol+phenylephrine,caffeine+chlorpheniramine+paracetamol+phenylephrine,,right
+foil,foil_20.jpg,hydrochlorothiazide+telmisartan,telmisartan+hydrochlorothiazide,,right
+foil,foil_21.jpg,atorvastatin+fenofibrate,fenofibrate+atorvastatin,,right
+foil,foil_22.jpg,rabeprazole,rabeprazole,,right
+foil,foil_23.jpg,betahistine,betahistine,,right
+foil,foil_24.jpg,etofylline+theophylline,etofylline+theophylline,,right
+foil,foil_25.jpg,metronidazole,,,nothing
+foil,foil_26.jpg,bilastine,bilastine,,right
+foil,foil_27.jpg,pantoprazole,pantoprazole,,right
+foil,foil_28.jpg,amlodipine+atenolol,amlodipine+atenolol,,right
+foil,foil_29.jpg,pantoprazole,pantoprazole,,right
+foil,foil_30.jpg,atenolol,atenolol,,right
+foil,foil_31.jpg,aceclofenac+paracetamol+thiocolchicoside,thiocolchicoside+paracetamol+aceclofenac,,right
+foil,foil_32.jpg,amlodipine,amlodipine,,right
+foil,foil_33.jpg,paracetamol,paracetamol,,right
+foil,foil_34.jpg,ibuprofen+paracetamol,paracetamol+ibuprofen,,right
+foil,foil_36.jpg,paracetamol,paracetamol,,right
+foil,foil_37.jpg,paracetamol,paracetamol,,right
+foil,foil_38.jpg,paracetamol,paracetamol,,right
+foil,foil_39.jpg,paracetamol,paracetamol,,right
