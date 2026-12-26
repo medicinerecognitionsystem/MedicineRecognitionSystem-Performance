@@ -1,0 +1,26 @@
+﻿group,photo,label_ingredients,v3_matched_names,could_be,verdict
+test,test_00.jpg,pantoprazole,pantoprazole,,right
+test,test_01.jpg,dapagliflozin+metformin+sitagliptin,sitagliptin+dapagliflozin+metformin,,right
+test,test_03.jpg,chlorthalidone,chlorthalidone,,right
+test,test_04.jpg,chlorthalidone+cilnidipine+telmisartan,,,nothing
+test,test_05.jpg,metformin+sitagliptin,sitagliptin+metformin,,right
+test,test_06.jpg,tinidazole,tinidazole,,right
+test,test_07.jpg,ofloxacin+ornidazole,ofloxacin+ornidazole,,right
+test,test_09.jpg,omeprazole,omeprazole,,right
+test,test_10.jpg,cinnarizine,cinnarizine,,right
+test,test_11.jpg,fexofenadine,fexofenadine,,right
+test,test_14.jpg,naproxen,naproxen,,right
+test,test_15.jpg,dicyclomine+mefenamic acid,dicyclomine+mefenamic acid,,right
+test,test_16.jpg,domperidone+rabeprazole,domperidone+rabeprazole,,right
+test,test_17.jpg,pantoprazole,pantoprazole,,right
+test,test_18.jpg,metronidazole,metronidazole,,right
+test,test_19.jpg,cefixime+ofloxacin,ofloxacin+cefixime,,right
+test,test_20.jpg,domperidone+pantoprazole,domperidone+pantoprazole,,right
+test,test_21.jpg,ofloxacin+ornidazole,ornidazole+ofloxacin,,right
+test,test_22.jpg,amlodipine+atenolol,amlodipine+atenolol,,right
+test,test_23.jpg,amoxicillin+clavulanic acid,clavulanic acid+amoxicillin,,right
+test,test_24.jpg,amlodipine,amlodipine,,right
+test,test_25.jpg,paracetamol,paracetamol,,right
+test,test_26.jpg,paracetamol,paracetamol,,right
+test,test_27.jpg,paracetamol,paracetamol,,right
+test,test_29.jpg,paracetamol,paracetamol,,right

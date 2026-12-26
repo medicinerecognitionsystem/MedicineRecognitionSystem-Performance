@@ -19,6 +19,8 @@ PUBLISHED = [
     ("v0", "v0/per-photo/held-out-{}-photos.csv", (51, 0, 4, 88)),
     ("v1", "v1/per-photo/held-out-{}-photos.csv", (51, 0, 3, 89)),
     ("v2", "v2/per-photo/held-out-{}-photos-rapidocr.csv", (136, 1, 0, 6)),
+    ("v3, web page", "v3/per-photo/held-out-{}-photos-web-page.csv", (136, 1, 0, 6)),
+    ("v3, Android app", "v3/per-photo/held-out-{}-photos-android-app.csv", (135, 2, 0, 6)),
     ("v2's matcher with EasyOCR", "v2/per-photo/held-out-{}-photos-easyocr.csv", (101, 1, 0, 41)),
 ]
 

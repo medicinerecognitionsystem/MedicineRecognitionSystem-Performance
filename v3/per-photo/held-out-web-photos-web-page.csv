@@ -1,0 +1,119 @@
+﻿group,photo,label_ingredients,v3_matched_names,could_be,verdict
+english,english_000.jpg,pregabalin,pregabalin,,right
+english,english_001.jpg,pregabalin,pregabalin,,right
+english,english_002.jpg,acetaminophen,paracetamol,,right
+english,english_003.jpg,acetaminophen,paracetamol,,right
+english,english_004.jpg,alendronate,alendronic acid,,right
+english,english_005.jpg,alendronate,alendronic acid,,right
+english,english_006.jpg,allopurinol,allopurinol,,right
+english,english_007.jpg,allopurinol,allopurinol,,right
+english,english_008.jpg,amlodipine,amlodipine,,right
+english,english_009.jpg,amlodipine,amlodipine,,right
+english,english_010.jpg,azithromycin,azithromycin,,right
+english,english_011.jpg,atenolol,atenolol,,right
+english,english_012.jpg,atenolol,atenolol,,right
+english,english_013.jpg,bupropion,,,nothing
+english,english_014.jpg,bupropion,bupropion,,right
+english,english_015.jpg,carboplatin,carboplatin,,right
+english,english_016.jpg,carboplatin,carboplatin,,right
+english,english_018.jpg,carvedilol,carvedilol,,right
+english,english_019.jpg,betamethasone,betamethasone,,right
+english,english_020.jpg,betamethasone,betamethasone,,right
+english,english_021.jpg,febuxostat,febuxostat,,right
+english,english_022.jpg,febuxostat,febuxostat,,right
+english,english_023.jpg,citalopram,citalopram,,right
+english,english_024.jpg,citalopram,citalopram,,right
+english,english_025.jpg,cyclosporine,cyclosporine,,right
+english,english_026.jpg,cyclosporine,cyclosporine,,right
+english,english_027.jpg,dabigatran,dabigatran,,right
+english,english_028.jpg,dabigatran,dabigatran,,right
+english,english_029.jpg,diltiazem,diltiazem,,right
+english,english_031.jpg,methotrexate,methotrexate,,right
+english,english_032.jpg,methotrexate,methotrexate,,right
+english,english_033.jpg,enalapril,enalapril,,right
+english,english_034.jpg,enalapril,enalapril,,right
+english,english_035.jpg,ezetimibe,ezetimibe,,right
+english,english_038.jpg,fentanyl,fentanyl,,right
+english,english_039.jpg,fexofenadine,fexofenadine,,right
+english,english_040.jpg,fexofenadine,fexofenadine,,right
+english,english_041.jpg,fluoxetine,fluoxetine,,right
+english,english_042.jpg,fluoxetine,fluoxetine,,right
+english,english_043.jpg,fluticasone+glycopyrronium+vilanterol,vilanterol+fluticasone furoate+glycopyrronium,,right
+english,english_044.jpg,fexofenadine,fexofenadine,,right
+english,english_045.jpg,folic acid,folic acid,,right
+english,english_046.jpg,folic acid,folic acid,,right
+english,english_047.jpg,furosemide,furosemide,,right
+english,english_048.jpg,furosemide,furosemide,,right
+english,english_049.jpg,hydrochlorothiazide,hydrochlorothiazide,,right
+english,english_050.jpg,hydrochlorothiazide,hydrochlorothiazide,,right
+english,english_051.jpg,irbesartan,irbesartan,,right
+english,english_052.jpg,irbesartan,irbesartan,,right
+english,english_053.jpg,mifepristone+misoprostol,mifepristone+misoprostol,,right
+english,english_054.jpg,misoprostol,misoprostol,,right
+english,english_055.jpg,isosorbide mononitrate,isosorbide mononitrate,,right
+english,english_056.jpg,isosorbide mononitrate,isosorbide mononitrate,,right
+english,english_057.jpg,lansoprazole,lansoprazole,,right
+english,english_061.jpg,levothyroxine,levothyroxine,,right
+english,english_062.jpg,levothyroxine,levothyroxine,,right
+english,english_063.jpg,loperamide,loperamide,,right
+english,english_064.jpg,loperamide,loperamide,,right
+english,english_065.jpg,loratadine,loratadine,,right
+english,english_066.jpg,loratadine,loratadine,,right
+english,english_068.jpg,lorazepam,,,nothing
+english,english_069.jpg,losartan,losartan,,right
+english,english_070.jpg,amlodipine+losartan,losartan+amlodipine,,right
+english,english_071.jpg,magnesium sulfate,magnesium sulphate,,right
+english,english_072.jpg,magnesium sulfate,magnesium sulphate,,right
+english,english_073.jpg,meloxicam+paracetamol,meloxicam,,partial
+english,english_074.jpg,meloxicam,meloxicam,,right
+english,english_075.jpg,metformin,metformin,,right
+english,english_076.jpg,metformin,metformin,,right
+english,english_077.jpg,metoclopramide,metoclopramide,,right
+english,english_078.jpg,metoclopramide,metoclopramide,,right
+english,english_079.jpg,metoprolol,metoprolol,,right
+english,english_080.jpg,metoprolol,metoprolol,,right
+english,english_081.jpg,metronidazole,metronidazole,,right
+english,english_082.jpg,metronidazole,metronidazole,,right
+english,english_083.jpg,linagliptin+metformin,linagliptin+metformin,,right
+english,english_084.jpg,linagliptin,linagliptin,,right
+english,english_085.jpg,ofloxacin+ornidazole,ofloxacin+ornidazole,,right
+english,english_086.jpg,ofloxacin,ofloxacin,,right
+english,english_087.jpg,domperidone+omeprazole,omeprazole+domperidone,,right
+english,english_088.jpg,omeprazole,omeprazole,,right
+english,english_089.jpg,ondansetron,ondansetron,,right
+english,english_090.jpg,ondansetron,,,nothing
+english,english_091.jpg,oxazepam,oxazepam,,right
+english,english_092.jpg,oxazepam,oxazepam,,right
+english,english_093.jpg,pantoprazole,pantoprazole,,right
+english,english_094.jpg,pantoprazole,pantoprazole,,right
+english,english_095.jpg,paracetamol,paracetamol,,right
+english,english_096.jpg,paracetamol,paracetamol,,right
+english,english_097.jpg,potassium chloride,,,nothing
+english,english_098.jpg,potassium chloride,potassium chloride,,right
+english,english_099.jpg,prednisolone,prednisolone,,right
+english,english_100.jpg,prednisolone,prednisolone,,right
+english,english_101.jpg,prochlorperazine,prochlorperazine,,right
+english,english_102.jpg,prochlorperazine,prochlorperazine,,right
+english,english_103.jpg,propranolol,propranolol,,right
+english,english_104.jpg,propranolol,propranolol,,right
+english,english_105.jpg,ramipril,ramipril,,right
+english,english_107.jpg,risedronate,risedronate,,right
+english,english_108.jpg,rofecoxib,rofecoxib,,right
+english,english_109.jpg,rosuvastatin,rosuvastatin,,right
+english,english_110.jpg,rosuvastatin,rosuvastatin,,right
+english,english_111.jpg,sodium chloride,sodium chloride,,right
+english,english_115.jpg,spironolactone,spironolactone,,right
+english,english_116.jpg,spironolactone,spironolactone,,right
+english,english_117.jpg,tacrolimus,tacrolimus,,right
+english,english_118.jpg,tacrolimus,tacrolimus,,right
+english,english_119.jpg,terbinafine,terbinafine,,right
+english,english_120.jpg,terbinafine,terbinafine,,right
+english,english_121.jpg,ticagrelor,ticagrelor,,right
+english,english_122.jpg,ticagrelor,ticagrelor,,right
+english,english_123.jpg,venlafaxine,,,nothing
+english,english_124.jpg,venlafaxine,venlafaxine,,right
+english,english_125.jpg,verapamil,verapamil,,right
+english,english_128.jpg,warfarin,warfarin,,right
+english,english_129.jpg,warfarin,warfarin,,right
+english,english_130.jpg,zolpidem,zolpidem,,right
+english,english_131.jpg,zolpidem,zolpidem,,right

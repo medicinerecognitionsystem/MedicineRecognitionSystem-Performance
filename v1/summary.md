@@ -53,8 +53,8 @@ The first five kinds are described in v2's `dataset/README.md`.
 - **Code:** v1 as it was before its new web layout. The benchmark ran from the v2
   folder, using copies of v1's matcher and name list that were identical to it,
   and EasyOCR with v1's settings.
-- **Before the later changes:** the results predate the new web layout and the openFDA
-  fix, which the published v1 has. Neither changed the reading or matching code.
+- **Before the later changes:** the results predate the openFDA fix and the change to v0's
+  web page and Android app (2026-12-25). Neither changed the reading or matching code.
 - **What was tested:** reading and matching only, not the server, openFDA or the apps.
   The original v1 also dropped a medicine when its openFDA lookup failed or found no
   label, so it could show fewer medicines in real use than this table suggests.
