@@ -49,7 +49,7 @@ right and 3 wrong.
 Seconds are medians for reading the text only, on the same eight photos of each size as v1
 and v2. Loading the model, matching and the openFDA lookup are not included.
 
-**Do not conclude from this that v0 reads more slowly than v1** (published: 1.7 and 11.5
+**This does not show that v0 is slower than v1** (1.7 and 11.5
 seconds). Repeated runs of the same work varied a lot that day:
 
 | Small photos, 2026-12-23, seconds | Runs |
@@ -61,13 +61,13 @@ seconds). Repeated runs of the same work varied a lot that day:
 - The same program gave from 1.7 to 2.2 seconds, and in v0's environment from 1.9 to 3.3. The
   difference between v0 and v1 is not clearly larger than that spread.
 - In v0's 4.7-second run, one photo took 31.8 seconds instead of about 3. Something interrupted
-  it; what it was is not known. The run is kept here, not dropped.
+  it, but we do not know what. The run is still included.
 - The large photos were timed once, with no check run beside them.
 - Memory was steady in every run, and matches v1's published figures.
 
 **Conditions:** 2026-12-23, 10:55 to 11:05. On mains power, high-performance plan, processor load
-1 to 5% and 10.8 GB of memory free at the start. No emulator, server or build was running. The
-Claude app, WhatsApp and a download manager were open but idle. v0's environment loads OpenCV
+1 to 5% and 10.8 GB of memory free at the start. No emulator, server or build was running, and
+the other open apps were idle. v0's environment loads OpenCV
 4.10.0 and numpy 2.1.2; v2's loads 5.1.0 and 2.5.5. Both use EasyOCR 1.7.2 and Torch 2.8.0.
 Every figure is in `scripts/v0/speed-raw.txt`.
 

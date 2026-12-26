@@ -1,7 +1,6 @@
 # v3 performance record
 
-v3 is an experiment. It does what v2 does, with the same name list and rules, but
-rewritten in C++. The web page uses the same reading models; the phone app adds a smaller one. The web
+v3 is v2 rewritten in C++, with the same name list and rules. The web page uses the same reading models; the phone app adds a smaller one. The web
 page's server and the phone app share that code, and the phone app reads the photo on the phone itself. Written on 2026-12-26 from saved results of 2026-12-25 and 26.
 
 **The correct answers were read from the photos by Claude, an AI model, and no person has checked
@@ -37,11 +36,11 @@ the 12 largest. If they give a name, the lighter PP-OCRv6 tiny reads the rest. O
 
 - The photo lost by shrinking is `test_21`: ofloxacin is named, ornidazole is not. Only 32 of the 143
   photos are larger than 1000 pixels, so this says little about large camera photos.
-- These rows were read on the laptop with the app's steps, not on a phone. In full size, the same code gave
+- We read these rows on the laptop, with the app's steps. In full size, the same code gave
   136 right, 1 partly right, 0 wrong and 6 with nothing found on a phone and in an emulator too.
 - **These rows were read with small only.** That the mix gives the same names on all 211 photos follows from
   the saved text of both models, and a sample of 72 scans of 68 photos on the laptop agreed. There was no full new
-  run. The rule was found on these same photos, so new ones are needed as proof.
+  run. The rule was found on these same photos, so it still needs a test on new ones.
 - No name shown early was wrong or taken back. On 4 of the 143 photos a second medicine was added later.
 
 **Use the held-out rows to compare versions.** The rules were adjusted while looking at `foil` and
@@ -85,10 +84,10 @@ the camera's own photo, after the camera had really taken one. Both versions of 
 | Camera and fast animation running while reading | 12.9 s | 11.0 to 14.2 | 14.9 to 17.0 s | 4 |
 | Now | 6.0 s | 5.4 to 7.3 | 8.2 to 9.1 s | 5 |
 
-- **Our own app caused more than half of the wait.** The scanning animation redrew the screen 90 times a second, and the live camera
-  picture kept about 3.5 of the phone's 8 cores busy. Now the camera and its light stop while a photo is read, the
-  photo is shown in their place, and the animation is drawn 25 times a second.
-- **The tests further down hid this,** because they timed the reading without the app's screen.
+- **The camera and the animation caused more than half of the wait.** The animation redrew the screen 90 times a second, and the
+  live camera picture kept about 3.5 of the phone's 8 cores busy. Now the camera and its light stop while a photo is read, and the
+  animation is drawn 25 times a second.
+- The tests of reading alone, further down, do not show this, because they leave out the app's screen.
 
 **One real packet,** a worn strip with ibuprofen and paracetamol, scanned four times with the current app:
 

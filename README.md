@@ -1,12 +1,11 @@
 # Performance of v0, v1, v2 and v3
 
-The measured results of four versions of a program that reads a photo of a medicine packet and
-names the medicine. The findings are at https://medicinerecognitionsystem.github.io.
+Test results for the four versions of the Medicine Recognition System, which reads a photo of a medicine packet and
+names the medicine. The [website](https://medicinerecognitionsystem.github.io) shows the main findings.
 
-**The correct answers were read from the photos by Claude, an AI model, and no person has checked
-them yet** (`dataset/labels.csv` in v2). A second, blind reading by Claude agreed on the medicines in
-all 143 photos (`label-check/`), but both readings could share a mistake. Treat every accuracy figure
-as provisional.
+**The accuracy figures are provisional.** Claude, an AI model, read the correct answers from the photos
+(`dataset/labels.csv` in v2). A second blind reading, also by Claude, found the same medicines in all 143 photos
+(`label-check/`), but no person has checked them yet.
 
 ## The comparison
 
@@ -23,25 +22,21 @@ These 143 photos were not used to write any version's name matching.
 | Seconds to read a large photo | 14.5 † | 11.5 | 2.8 | as v2 ‡ |
 | Most memory used | 4.5 GB | 4.5 GB | 0.5 GB | 0.4 GB ‡ |
 
-\* One of the four is only two spellings of one medicine (cyclosporine and cyclosporin).
+\* One of the four is only another spelling of the same medicine (cyclosporine and cyclosporin).
 
-† Measured on a different day from v1 and v2, and the runs varied a lot (2.2 to 4.7 seconds for small
-photos). **These figures do not show that v0 is slower than v1.** Both use the same reading program
-and settings, so similar speed is expected.
+† Measured on a different day, and the runs varied a lot (2.2 to 4.7 seconds for small photos). v0 and v1 read photos
+with the same program and settings, so **this does not show that v0 is slower.**
 
-‡ Measured another way: whole uploads to v2's and v3's servers, taking turns. v3 was not measurably faster,
-and used 411 MB at most against v2's 526 MB. See `v3/summary.md`.
+‡ Measured with whole uploads to the v2 and v3 servers, taking turns. v3 was not measurably faster, and used 411 MB
+at most against v2's 526 MB. See `v3/summary.md`.
 
-- **v0 to v1: no gain in accuracy.** They read photos the same way, and their different name
-  matching came out level.
-- **v1 to v2: the big gain.** With EasyOCR's text unchanged, v2's name matching raises the score
-  from 51 to 101. RapidOCR then raises it to 136.
-- **v2 to v3: the same answers, by design.** v3 is an experiment: v2's steps rewritten in C++, so that a
-  phone can do them without a server.
-- **v3's Android app** shrinks photos to 1000 pixels to save time: 135 right, 2 partly right, 0 wrong and
-  6 with nothing found. It now reads part of the text with a smaller model. By the saved text this changes
-  no names, but there was no full new run. On a budget phone, the name comes about 6 seconds after the tap. The app
-  was tried on one real packet, a worn strip: all four timed scans showed both of its medicines.
+- **v0 to v1:** the same accuracy. Both read photos the same way, and the new name matching did no better.
+- **v1 to v2:** the new name matching alone raises the score from 51 to 101. RapidOCR raises it to 136.
+- **v2 to v3:** the same answers. v3 is v2 rewritten in C++, so that a phone can run it without a server.
+- **v3's Android app:** 135 right, 2 partly right, 0 wrong and 6 with nothing found. It shrinks photos to 1000 pixels to
+  save time. These figures are from before it got a second, smaller reading model. The saved text gives the same names with
+  both, but there was no full new run. On a budget phone the name appears about 6 seconds after the tap. The app has been
+  tried on one real packet.
 
 ## The other photos
 
@@ -52,12 +47,12 @@ and used 411 MB at most against v2's 526 MB. See `v3/summary.md`.
 | `foreign`: Tunisian boxes in French | 38 | not measured | not measured | 32 (84%) | not measured |
 | `blank`: no readable name, so finding nothing is right | 38 | 38 | 38 | 38 | not measured |
 
-**`foil`, `pack` and `foreign` were used while writing v2's name matching, which v3 also uses, so they favour both.** Do not
-use them as the main comparison.
+We used `foil`, `pack` and `foreign` while writing the name matching of v2 and v3, so these results favour both. **Compare the
+versions with the 143 photos above.**
 
 ## What is in each folder
 
-- `summary.md`: the results in plain language, and how they were measured.
+- `summary.md`: the results, and how we measured them.
 - `results.csv`: one row per dataset, with the same columns for every version. An empty cell means
   "not measured".
 - `per-photo/`: the answer for each photo.
