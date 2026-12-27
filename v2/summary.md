@@ -123,5 +123,5 @@ EasyOCR trying rotated text, and RapidOCR with v1's matcher, are in v2's
 - EasyOCR on `foreign`: 38 photos.
 - Speed and memory for `foil`, `pack`, `foreign` and `blank` separately.
 - Speed of a whole scan over Wi-Fi, with a real packet, or on the web page.
-- The iPhone app. It has the same change, but has never been compiled or run.
+- The iPhone app. It has the same change, but has not been tried on an iPhone.
 - v1's own three `dataset/` photos, as a scored set.
