@@ -162,4 +162,4 @@ Earlier runs on 2026-12-25 and 26, with small only. Six large photos:
 - `foreign` and `blank`: 38 photos each.
 - The accuracy on real packets. One packet was scanned, only to see how long it takes.
 - The mix of models in a full run over the 143 photos, or on new photos.
-- The iPhone app. It is written, but has never been compiled or run.
+- The iPhone app. It passes its tests in a simulator, but has not been tried on an iPhone.
