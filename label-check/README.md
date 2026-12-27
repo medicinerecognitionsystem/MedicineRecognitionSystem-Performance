@@ -2,6 +2,9 @@
 
 **This is a second reading by Claude, not a human check.** The saved answers also came from Claude, so both readings could share the same mistake.
 
+**Update, 2026-12-26:** Manish Majhi has now compared the medicine names on all 143 photos with the saved answers, by eye, and found no
+mistake. Strengths and brands were not part of that check.
+
 I opened all 143 comparison photos (118 `english`, 25 `test`) and wrote down what I saw before looking at the saved answers. None was skipped. The other photo groups were not checked. Nothing in the project was changed.
 
 **Update, 2026-12-23:** two brand spellings were corrected in v2's `dataset/labels.csv`: `test_15` is `mefkal` (was `meftal`) and `english_085` is `ofloglee` (was `oflaglee`). Nothing else in that file was changed. With the same saved OCR text, RapidOCR's brand names read letter for letter go from 117 to 118 of 124 (94% to 95%). EasyOCR's brand figures and every "every medicine right" figure stay the same. The rest of this page describes the check as it was before the correction.

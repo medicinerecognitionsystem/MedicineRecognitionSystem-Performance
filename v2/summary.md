@@ -4,8 +4,8 @@ v2 reads packets with RapidOCR and matches the text to about 1,900 ingredient na
 threshold of 85%. Written on 2026-12-23 from results that already existed. No photo was read
 again and nothing was timed again. The times on a phone were added on 2026-12-26.
 
-**The correct answers were read from the photos by Claude, an AI model, and no person has checked
-them yet.** Treat every accuracy figure here as provisional until then.
+The correct answers were read from the photos by Claude, an AI model. Manish Majhi then checked the medicine names on all 143
+comparison photos and found no mistake.
 
 ## Results: v2 (RapidOCR with v2's matcher)
 

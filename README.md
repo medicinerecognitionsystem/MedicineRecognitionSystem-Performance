@@ -3,9 +3,9 @@
 Test results for the four versions of the Medicine Recognition System, which reads a photo of a medicine packet and
 names the medicine. The [website](https://medicinerecognitionsystem.github.io) shows the main findings.
 
-**The accuracy figures are provisional.** Claude, an AI model, read the correct answers from the photos
+Claude, an AI model, read the correct answers from the photos
 (`dataset/labels.csv` in v2). A second blind reading, also by Claude, found the same medicines in all 143 photos
-(`label-check/`), but no person has checked them yet.
+(`label-check/`). Manish Majhi then compared all 143 photos with the saved answers and found no wrong medicine name.
 
 ## The comparison
 
@@ -36,7 +36,7 @@ at most against v2's 526 MB. See `v3/summary.md`.
 - **v3's Android app:** 135 right, 2 partly right, 0 wrong and 6 with nothing found. It shrinks photos to 1000 pixels to
   save time. These figures are from before it got a second, smaller reading model. The saved text gives the same names with
   both, but there was no full new run. On a budget phone the name appears about 6 seconds after the tap. The app has been
-  tried on one real packet.
+  tried on six real packets.
 
 ## The other photos
 

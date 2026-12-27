@@ -3,8 +3,8 @@
 v3 is v2 rewritten in C++, with the same name list and rules. The web page uses the same reading models; the phone app adds a smaller one. The web
 page's server and the phone app share that code, and the phone app reads the photo on the phone itself. Written on 2026-12-26 from saved results of 2026-12-25 and 26.
 
-**The correct answers were read from the photos by Claude, an AI model, and no person has checked
-them yet.** Treat every accuracy figure here as provisional until then.
+The correct answers were read from the photos by Claude, an AI model. Manish Majhi then checked the medicine names on all 143
+comparison photos and found no mistake.
 
 ## Results: the web page
 
@@ -98,6 +98,17 @@ the camera's own photo, after the camera had really taken one. Both versions of 
 
 - About 1.2 seconds of it is taking the photo.
 - This is one packet on one phone. It shows how long a scan takes, not how often it is right.
+
+**Six real packets,** ten scans in airplane mode on 27 December 2026, with the app that has its descriptions stored:
+
+| | Median | Eight scans | Two scans |
+|---|---:|---:|---:|
+| Tap to the name | 5.9 s | 4.9 to 6.6 s | 11.1 and 11.4 s |
+
+- Every name was right. We did not find out why two scans took longer.
+- A stored description takes about 1 millisecond. Asking openFDA took 1.1 seconds for one ingredient (median of 16 lookups, 8
+  ingredients, over Wi-Fi).
+
 - A real scan with a much earlier version took about 22 seconds.
 
 ## Reading only, on a phone

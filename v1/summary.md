@@ -3,8 +3,8 @@
 v1 reads packets with EasyOCR and matches the text to about 22,000 US product names.
 Written on 2026-12-23 from results that already existed. No new benchmark was run.
 
-**The correct answers were read from the photos by Claude, an AI model, and no person has checked
-them yet.** Treat every accuracy figure here as provisional until then.
+The correct answers were read from the photos by Claude, an AI model. Manish Majhi then checked the medicine names on all 143
+comparison photos and found no mistake.
 
 ## Results
 
